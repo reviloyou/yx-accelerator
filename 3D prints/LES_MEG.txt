@@ -1,0 +1,47 @@
+RINGAKSELERATOR: 3D-PRINT OG MONTERING
+=====================================
+
+Versjon 3: samme pinnehull i endene som versjon 1, så nye og allerede printede segmenter
+passer sammen. Hullene for LED, skruer og spolekropp er kompensert for bøyingen.
+Segmenter printet fra versjon 1: testet, LED-en går helt inn i alle indre hull, også i målesegmentet,
+så ingen boring trengs.
+Spolekroppen er nå 23,2 mm og passer i begge versjonene. En gammel 24 mm spolekropp passer
+bare i versjon 3; i versjon 1 må luka files ca. 0,3 mm på hver side ved innerkanten.
+
+Hovedmål
+- Slangesenter: R = 250 mm, 8 segmenter à 45 grader (196,35 mm langs senterlinjen)
+- Kulas senter går på r = 251 mm, fordi kula presses mot ytterveggen
+- Buelengde mellom to IR-porter: 2 * pi * 0,251 / 8 = 0,1971 m
+- Slange: klar PVC, ID 16 / OD 18 mm, klikkes ned i sporet
+- Slangesenter ligger 22 mm over plata
+- Kjøreretning: mot klokka sett ovenfra
+
+Filer og antall
+- ringsegment_standard.stl   7 stk. (spoleluke + 1 IR-port 30 mm før spolesenter)
+- ringsegment_maaling.stl    1 stk. (ekstra IR-port 80 mm før spolesenter, 50 mm mellom portene)
+- spolekropp.stl             9 stk. (8 + 1 reserve, ID 18,8 mm, 23,2 mm lang, viklelengde 19,2 mm)
+- batch_spolekropper_9stk.stl printplate med alle 9 spolekropper, 112 x 112 mm
+- prototype_rett_210mm.stl   1 stk. (portene på -80, -30, +40 og +90 mm som i prototypeplanen)
+- plassering_plate.pdf/png   tegning til plata, side 2 har koordinater for alle skruehull
+- borplan_plate_600x600.pdf  A3-arbeidstegning til bygg og anlegg, hullkoordinater fra hjørnet
+- skruehull.csv              samme koordinater som tabell (fra nedre venstre hjørne)
+
+Printinnstillinger (forslag)
+- PETG eller PLA, 0,2 mm lag, 4 vegger, 25 % fyll
+- Segmentene printes flatt slik filen ligger, uten støtte
+- Segmentet er 207 x 59 mm og passer på en 220 x 220 mm plate
+- Spolekroppen printes stående, uten støtte
+- Print ett segment og én spolekropp først, og test slangen og spolekroppen før resten
+
+Montering
+1. Tre de 8 spolekroppene inn på slangen før ringen lukkes.
+2. Stikk biter av 1,75 mm filament (ca. 15 mm) i de tre pinnehullene i endene og skyv segmentene
+   sammen. Det blir 3 pinner per skjøt, 24 til sammen. Pinnene holder høyden og sporet på linje.
+3. Legg ringen på plata. Avstanden fra plata-kanten til ytterkanten av basen skal være 29 mm
+   ved 0, 90, 180 og 270 grader. Diameter over ytterkant av basen: 542 mm.
+4. Skru fast med 3,5 mm treskruer. To diagonale skruer per segment holder. Bruk messing- eller
+   rustfrie skruer, eller hold stålskruer minst 3 cm fra spolene.
+5. Klipp slangen rett med skarp kniv. Start med ca. 1572 mm og tilpass til endene møtes uten spenn.
+   Legg skjøten mellom spole og skrue (se tegningen), og hold den med en stripe tynn tape.
+6. LED i ytre hull, fototransistor i indre hull, så ledningene går inn mot elektronikken.
+   Dekk portene med svart tape mot lys fra rommet.

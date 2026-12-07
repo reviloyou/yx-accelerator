@@ -1,0 +1,33 @@
+# PlatformIO (ESP32 firmware in Programs/)
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# VS Code: keep extensions.json, ignore the rest (PlatformIO regenerates it)
+**/.vscode/*
+!**/.vscode/extensions.json
+
+# Python (3D generator and data analysis)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 3D generator output; the STL files that matter are committed in 3D prints/
+3D prints/generator/out/
+
+# Sliced files are printer specific
+*.gcode
+*.bgcode
+
+# Local Claude settings
+.claude/settings.local.json
+
+# Office lock files
+~$*
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
